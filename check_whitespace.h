@@ -4,7 +4,7 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
-char* strip(char const *str);
+char const *strip(char const *str);
 int is_clean(char const *str);
 
 #ifdef __cplusplus
