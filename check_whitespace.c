@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include "check_whitespace.h"
 
 /*
  * Strips spaces from both the front and back of a string,
